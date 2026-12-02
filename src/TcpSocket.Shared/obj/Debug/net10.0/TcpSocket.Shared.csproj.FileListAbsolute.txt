@@ -1,0 +1,11 @@
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\bin\Debug\net10.0\TcpSocket.Shared.deps.json
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\bin\Debug\net10.0\TcpSocket.Shared.dll
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\bin\Debug\net10.0\TcpSocket.Shared.pdb
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\TcpSocket.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\TcpSocket.Shared.AssemblyInfoInputs.cache
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\TcpSocket.Shared.AssemblyInfo.cs
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\TcpSocket.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\TcpSocket.Shared.dll
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\refint\TcpSocket.Shared.dll
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\TcpSocket.Shared.pdb
+C:\Users\Suraj\OneDrive\Desktop\Projects\TCP Assignment\src\TcpSocket.Shared\obj\Debug\net10.0\ref\TcpSocket.Shared.dll

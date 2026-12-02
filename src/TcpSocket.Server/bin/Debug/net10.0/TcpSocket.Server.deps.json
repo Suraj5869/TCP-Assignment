@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TcpSocket.Server/1.0.0": {
+        "dependencies": {
+          "TcpSocket.Shared": "1.0.0"
+        },
+        "runtime": {
+          "TcpSocket.Server.dll": {}
+        }
+      },
+      "TcpSocket.Shared/1.0.0": {
+        "runtime": {
+          "TcpSocket.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TcpSocket.Server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TcpSocket.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

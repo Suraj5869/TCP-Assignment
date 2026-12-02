@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74105B82-458D-4081-890E-6A402F0B3B21}|src\\TcpSocket.Client\\TcpSocket.Client.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74105B82-458D-4081-890E-6A402F0B3B21}|src\\TcpSocket.Client\\TcpSocket.Client.csproj|solutionrelative:src\\tcpsocket.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3105A9F-DA2E-4478-BDD3-A1154FD47B90}|src\\TcpSocket.Server\\TcpSocket.Server.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3105A9F-DA2E-4478-BDD3-A1154FD47B90}|src\\TcpSocket.Server\\TcpSocket.Server.csproj|solutionrelative:src\\tcpsocket.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3076D8BC-54B0-4E8A-BA43-DBB2555534B4}|src\\TcpSocket.Shared\\TcpSocket.Shared.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.shared\\encryption\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3076D8BC-54B0-4E8A-BA43-DBB2555534B4}|src\\TcpSocket.Shared\\TcpSocket.Shared.csproj|solutionrelative:src\\tcpsocket.shared\\encryption\\encryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3076D8BC-54B0-4E8A-BA43-DBB2555534B4}|src\\TcpSocket.Shared\\TcpSocket.Shared.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.shared\\messagestream\\messagestream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3076D8BC-54B0-4E8A-BA43-DBB2555534B4}|src\\TcpSocket.Shared\\TcpSocket.Shared.csproj|solutionrelative:src\\tcpsocket.shared\\messagestream\\messagestream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3076D8BC-54B0-4E8A-BA43-DBB2555534B4}|src\\TcpSocket.Shared\\TcpSocket.Shared.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.shared\\encryption\\iencryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3076D8BC-54B0-4E8A-BA43-DBB2555534B4}|src\\TcpSocket.Shared\\TcpSocket.Shared.csproj|solutionrelative:src\\tcpsocket.shared\\encryption\\iencryptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3105A9F-DA2E-4478-BDD3-A1154FD47B90}|src\\TcpSocket.Server\\TcpSocket.Server.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.server\\data\\servercollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3105A9F-DA2E-4478-BDD3-A1154FD47B90}|src\\TcpSocket.Server\\TcpSocket.Server.csproj|solutionrelative:src\\tcpsocket.server\\data\\servercollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3105A9F-DA2E-4478-BDD3-A1154FD47B90}|src\\TcpSocket.Server\\TcpSocket.Server.csproj|c:\\users\\suraj\\onedrive\\desktop\\projects\\tcp assignment\\src\\tcpsocket.server\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3105A9F-DA2E-4478-BDD3-A1154FD47B90}|src\\TcpSocket.Server\\TcpSocket.Server.csproj|solutionrelative:src\\tcpsocket.server\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Server\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Server\\Program.cs",
+              "RelativeToolTip": "src\\TcpSocket.Server\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwGUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:45:32.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Client\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Client\\Program.cs",
+              "RelativeToolTip": "src\\TcpSocket.Client\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:03:06.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EncryptionService.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Shared\\Encryption\\EncryptionService.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Shared\\Encryption\\EncryptionService.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Shared\\Encryption\\EncryptionService.cs",
+              "RelativeToolTip": "src\\TcpSocket.Shared\\Encryption\\EncryptionService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:43:32.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MessageStream.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Shared\\MessageStream\\MessageStream.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Shared\\MessageStream\\MessageStream.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Shared\\MessageStream\\MessageStream.cs",
+              "RelativeToolTip": "src\\TcpSocket.Shared\\MessageStream\\MessageStream.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAADwv18AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T14:01:26.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEncryptionService.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Shared\\Encryption\\IEncryptionService.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Shared\\Encryption\\IEncryptionService.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Shared\\Encryption\\IEncryptionService.cs",
+              "RelativeToolTip": "src\\TcpSocket.Shared\\Encryption\\IEncryptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:41:53.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RequestService.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Server\\Services\\RequestService.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Server\\Services\\RequestService.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Server\\Services\\RequestService.cs",
+              "RelativeToolTip": "src\\TcpSocket.Server\\Services\\RequestService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:44:59.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServerCollection.cs",
+              "DocumentMoniker": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Server\\Data\\ServerCollection.cs",
+              "RelativeDocumentMoniker": "src\\TcpSocket.Server\\Data\\ServerCollection.cs",
+              "ToolTip": "C:\\Users\\Suraj\\OneDrive\\Desktop\\Projects\\TCP Assignment\\src\\TcpSocket.Server\\Data\\ServerCollection.cs",
+              "RelativeToolTip": "src\\TcpSocket.Server\\Data\\ServerCollection.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:41:39.407Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
